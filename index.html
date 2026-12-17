@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GamesNest Studios Privacy Policy. Learn how we collect, use, and protect information when you use our mobile games and services.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Privacy Policy | GamesNest Studios</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Arial, sans-serif;
+      background: #080d1a;
+      color: #e5e7eb;
+      line-height: 1.8;
+    }
+
+    a {
+      color: #8b9cff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #b7c1ff;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 75px 20px 65px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 20% 20%, #5144a9 0, transparent 35%),
+        radial-gradient(circle at 80% 70%, #174c91 0, transparent 35%),
+        linear-gradient(135deg, #111a36, #10152b 60%, #17112f);
+      border-bottom: 1px solid #293455;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 25px;
+      font-weight: 800;
+      font-size: 17px;
+      letter-spacing: 2px;
+      color: white;
+    }
+
+    .brand-icon {
+      width: 43px;
+      height: 43px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #7589ff, #a45cff);
+      box-shadow: 0 7px 25px #7967ff55;
+      font-size: 23px;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 55px);
+      line-height: 1.2;
+      margin-bottom: 16px;
+      color: #fff;
+      letter-spacing: -1.5px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      color: #c0c8e2;
+      font-size: 16px;
+    }
+
+    .effective-date {
+      display: inline-block;
+      margin-top: 23px;
+      padding: 8px 17px;
+      border: 1px solid #7b8cff66;
+      border-radius: 30px;
+      background: #ffffff0c;
+      color: #dce1ff;
+      font-size: 13px;
+    }
+
+    .container {
+      width: min(1100px, 92%);
+      margin: 45px auto 75px;
+      display: grid;
+      grid-template-columns: 245px 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 25px;
+      padding: 23px 17px;
+      background: #10182b;
+      border: 1px solid #26334e;
+      border-radius: 18px;
+    }
+
+    .sidebar h3 {
+      color: white;
+      font-size: 14px;
+      margin: 0 0 15px 8px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 9px 11px;
+      margin: 4px 0;
+      border-radius: 9px;
+      color: #aebbd5;
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    .sidebar a:hover {
+      background: #263456;
+      color: white;
+      transform: translateX(3px);
+    }
+
+    .content {
+      min-width: 0;
+    }
+
+    .intro,
+    .policy-card {
+      background: linear-gradient(145deg, #141e33, #101829);
+      border: 1px solid #26334e;
+      border-radius: 17px;
+      padding: 27px 30px;
+      margin-bottom: 20px;
+      box-shadow: 0 12px 35px #00000020;
+    }
+
+    .intro {
+      border-left: 4px solid #8492ff;
+    }
+
+    .intro h2,
+    .policy-card h2 {
+      color: #fff;
+      font-size: 21px;
+      line-height: 1.4;
+      margin-bottom: 13px;
+    }
+
+    .policy-card h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .number {
+      width: 35px;
+      height: 35px;
+      flex-shrink: 0;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #526eff, #a45cff);
+      color: white;
+      font-size: 14px;
+    }
+
+    p {
+      color: #b8c4d9;
+      margin-bottom: 13px;
+      font-size: 15px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-card ul {
+      padding-left: 22px;
+      margin: 13px 0;
+    }
+
+    .policy-card li {
+      color: #b8c4d9;
+      margin-bottom: 7px;
+      padding-left: 4px;
+      font-size: 14px;
+    }
+
+    .policy-card li::marker {
+      color: #8795ff;
+    }
+
+    .subheading {
+      color: #e0e5ff;
+      font-weight: 700;
+      margin: 18px 0 7px;
+      display: block;
+    }
+
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 16px 0;
+    }
+
+    .service {
+      border: 1px solid #35446a;
+      background: #1b2943;
+      border-radius: 8px;
+      padding: 6px 12px;
+      color: #cbd5ff;
+      font-size: 12px;
+    }
+
+    .contact-card {
+      background: linear-gradient(120deg, #25356a, #49316f);
+      border: 1px solid #7779d9;
+    }
+
+    .contact-card p {
+      color: #e1e6ff;
+    }
+
+    .contact-card a {
+      color: white;
+      font-weight: 700;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      border-top: 1px solid #26334e;
+      background: #0d1424;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: #8794ae;
+    }
+
+    footer strong {
+      color: #c3ccff;
+    }
+
+    @media (max-width: 760px) {
+      .container {
+        grid-template-columns: 1fr;
+        margin-top: 25px;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 3px;
+      }
+
+      .intro,
+      .policy-card {
+        padding: 22px 19px;
+      }
+
+      .hero {
+        padding: 55px 18px 45px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .sidebar nav {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="brand">
+      <div class="brand-icon">🎮</div>
+      GAMESNEST STUDIOS
+    </div>
+
+    <h1>Privacy Policy</h1>
+
+    <p>
+      Your privacy matters to us. Learn how GamesNest Studios
+      handles information when you use our games and services.
+    </p>
+
+    <div class="effective-date">
+      Effective Date: December 17, 2026
+    </div>
+  </header>
+
+  <main class="container">
+
+    <aside class="sidebar">
+      <h3>On This Page</h3>
+      <nav>
+        <a href="#introduction">Introduction</a>
+        <a href="#collection">1. Information Collection</a>
+        <a href="#log-data">2. Log Data</a>
+        <a href="#cookies">3. Cookies</a>
+        <a href="#providers">4. Service Providers</a>
+        <a href="#security">5. Data Security</a>
+        <a href="#children">6. Children's Privacy</a>
+        <a href="#links">7. External Links</a>
+        <a href="#changes">8. Policy Changes</a>
+        <a href="#contact">9. Contact Us</a>
+      </nav>
+    </aside>
+
+    <div class="content">
+
+      <section class="intro" id="introduction">
+        <h2>Welcome to GamesNest Studios</h2>
+
+        <p>
+          GamesNest Studios develops and provides free-to-use
+          mobile applications and services (collectively, our
+          "Services"). This Privacy Policy explains how we collect,
+          use, and protect information when you use any of our
+          apps or Services.
+        </p>
+
+        <p>
+          By downloading, accessing, or using our Services, you
+          agree to the practices described in this Privacy Policy.
+          We use information solely to operate, maintain, and
+          improve our Services, and we do not sell or share your
+          personal information except as outlined below.
+        </p>
+      </section>
+
+      <section class="policy-card" id="collection">
+        <h2><span class="number">01</span> Information Collection and Use</h2>
+
+        <p>
+          To deliver a smooth and reliable experience, we may
+          request certain personally identifiable information.
+          Any information we request directly is retained on your
+          device and is not collected or stored on our own servers.
+        </p>
+
+        <p>
+          However, our apps may integrate third-party services
+          that collect information used to identify you or your
+          device, display ads, or analyze app performance.
+        </p>
+
+        <span class="subheading">Third-Party Service Providers</span>
+
+        <p>
+          Depending on the app, we may use the following
+          third-party services, each governed by its own
+          Privacy Policy:
+        </p>
+
+        <div class="services">
+          <span class="service">Google Play Services</span>
+          <span class="service">AdMob</span>
+          <span class="service">Google Analytics for Firebase</span>
+          <span class="service">Facebook</span>
+          <span class="service">Fabric</span>
+          <span class="service">Matomo</span>
+          <span class="service">Clicky</span>
+          <span class="service">Appodeal</span>
+          <span class="service">Unity</span>
+          <span class="service">One Signal</span>
+          <span class="service">AppLovin</span>
+          <span class="service">Vungle</span>
+          <span class="service">StartApp</span>
+          <span class="service">AdColony</span>
+        </div>
+      </section>
+
+      <section class="policy-card" id="log-data">
+        <h2><span class="number">02</span> Log Data and Diagnostics</h2>
+
+        <p>
+          If an error or crash occurs while you are using our
+          Services, we may collect diagnostic information
+          (through third-party tools) on your device, referred
+          to as Log Data. This may include:
+        </p>
+
+        <ul>
+          <li>Your device's Internet Protocol (IP) address</li>
+          <li>Device name and model</li>
+          <li>Operating system version</li>
+          <li>App configuration at the time of use</li>
+          <li>The date and time you accessed the Service</li>
+          <li>Other relevant technical and diagnostic statistics</li>
+        </ul>
+      </section>
+
+      <section class="policy-card" id="cookies">
+        <h2><span class="number">03</span> Cookies and Tracking Technologies</h2>
+
+        <p>
+          Cookies are small files containing anonymous unique
+          identifiers that are sent to your browser by websites
+          you visit and stored on your device's internal memory.
+        </p>
+
+        <p>
+          While our Services do not use cookies explicitly,
+          third-party code and libraries integrated into our
+          apps may use cookies or similar technologies to collect
+          information and improve their services. You can choose
+          to accept or refuse these cookies and adjust your
+          device or browser settings accordingly. Refusing
+          cookies may limit certain features within our Services.
+        </p>
+      </section>
+
+      <section class="policy-card" id="providers">
+        <h2><span class="number">04</span> Service Providers</h2>
+
+        <p>
+          We may work with third-party companies and individuals
+          to support our Services, including:
+        </p>
+
+        <ul>
+          <li>Facilitating and hosting our Services</li>
+          <li>Providing Services on our behalf</li>
+          <li>Performing Service-related maintenance or support</li>
+          <li>Assisting us in analyzing how our Services are used</li>
+        </ul>
+
+        <p>
+          These third parties may access your Personal Information
+          only as necessary to perform tasks on our behalf and
+          are obligated not to disclose or use it for any other purpose.
+        </p>
+      </section>
+
+      <section class="policy-card" id="security">
+        <h2><span class="number">05</span> Data Security</h2>
+
+        <p>
+          We value your trust in providing us with your Personal
+          Information and strive to use commercially acceptable
+          means to protect it. However, no method of transmission
+          over the internet or electronic storage is 100% secure
+          and reliable, and we cannot guarantee absolute security.
+        </p>
+      </section>
+
+      <section class="policy-card" id="children">
+        <h2><span class="number">06</span> Children's Privacy</h2>
+
+        <p>
+          Our Services are not directed toward anyone under the
+          age of 13. We do not knowingly collect personally
+          identifiable information from children under 13.
+          If we become aware that a child under 13 has provided
+          us with personal information, we will delete it
+          immediately from our servers.
+        </p>
+
+        <p>
+          If you are a parent or guardian and believe your child
+          has shared personal information with us, please
+          contact us so we can take prompt action.
+        </p>
+      </section>
+
+      <section class="policy-card" id="links">
+        <h2><span class="number">07</span> Links to Other Sites</h2>
+
+        <p>
+          Our Services may contain links to external websites
+          or services. If you click a third-party link, you will
+          be directed to that site. Because we do not operate
+          these external sites, we strongly recommend reviewing
+          their Privacy Policies.
+        </p>
+
+        <p>
+          We have no control over—and assume no responsibility
+          for—the content, privacy policies, or practices of any
+          third-party sites or services.
+        </p>
+      </section>
+
+      <section class="policy-card" id="changes">
+        <h2><span class="number">08</span> Changes to This Privacy Policy</h2>
+
+        <p>
+          We may update this Privacy Policy from time to time
+          to reflect changes in our Services or legal requirements.
+          We encourage you to review this page periodically.
+          Any updates take effect immediately upon being posted
+          on this page.
+        </p>
+      </section>
+
+      <section class="policy-card contact-card" id="contact">
+        <h2><span class="number">09</span> Contact Us</h2>
+
+        <p>
+          If you have any questions, concerns, or suggestions
+          regarding this Privacy Policy, please contact us at:
+        </p>
+
+        <p><strong>GamesNest Studios</strong></p>
+
+        <p>
+          Email:
+          <a href="mailto:gamenext561@gmail.com">
+            gamenext561@gmail.com
+          </a>
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>
+      © 2026 <strong>GamesNest Studios</strong>.
+      All Rights Reserved.
+    </p>
+    <p>Thank you for choosing our games and services.</p>
+  </footer>
+
+</body>
+</html>
